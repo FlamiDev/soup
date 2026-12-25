@@ -1,3 +1,4 @@
+#[derive(Clone)]
 pub struct Walker<'l, T> {
     items: &'l [T],
     len: usize,
